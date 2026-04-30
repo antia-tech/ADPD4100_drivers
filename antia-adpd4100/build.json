@@ -1,0 +1,8 @@
+{
+    "stm32mp157-dk1":{
+        "i2c": {
+            "flags": "",
+            "hardware": ["adpd410x"]
+        }
+    }
+}
